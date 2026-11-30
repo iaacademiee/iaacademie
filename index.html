@@ -1,118 +1,336 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IA Académie – Formations en intelligence artificielle</title>
-<meta name="robots" content="index, follow">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"EducationalOrganization","name":"IA Académie","description":"Formations en ligne sur l’intelligence artificielle : ChatGPT et IA, marketing digital, automatisation. Un seul abonnement pour toutes les formations.","inLanguage":"fr"}
-</script>
-<meta name="description" content="Formations en ligne sur l’intelligence artificielle : ChatGPT et IA, marketing digital, automatisation. Un seul abonnement pour toutes les formations.">
-<meta property="og:title" content="IA Académie – Formations en intelligence artificielle">
-<meta property="og:description" content="Apprenez à utiliser l’IA avec des cours simples, des exemples et des exercices. Un seul abonnement.">
-<style>
-:root{--bg:#fbfaf7;--card:#fff;--ink:#16181d;--mute:#5d6470;--line:#e6e2d9;--accent:#5b3df5;--accent2:#ff7a45;--soft:#efeafe;color-scheme:light;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1115;--card:#181b22;--ink:#f1f2f5;--mute:#9aa1ae;--line:#2a2e38;--accent:#8c78ff;--accent2:#ff8f5e;--soft:#211d3d;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f1115;--card:#181b22;--ink:#f1f2f5;--mute:#9aa1ae;--line:#2a2e38;--accent:#8c78ff;--accent2:#ff8f5e;--soft:#211d3d;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-.w{max-width:1080px;margin:0 auto;padding:0 20px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.logo{font-weight:800;font-size:20px}.logo b{color:var(--accent)}
-nav a{color:var(--mute);text-decoration:none;margin-left:20px;font-size:15px}
-.btn{display:inline-block;background:var(--accent);color:#fff;border:0;padding:13px 24px;border-radius:12px;font:600 16px inherit;font-family:inherit;cursor:pointer;text-decoration:none}
-.btn.o{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.hero{padding:56px 0 40px;text-align:center}
-.tag{display:inline-block;background:var(--soft);color:var(--accent);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:600}
-h1{font-size:clamp(32px,6vw,56px);line-height:1.1;margin:18px 0;letter-spacing:-1px}
-h1 em{font-style:normal;color:var(--accent)}
-.hero p{max-width:620px;margin:0 auto 26px;color:var(--mute);font-size:18px}
-.stats{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin-top:34px;color:var(--mute);font-size:14px}
-.stats b{display:block;font-size:26px;color:var(--ink)}
-section{padding:48px 0}
-h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px;letter-spacing:-.5px}
-.sub{color:var(--mute);margin:0 0 28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
-.card .ic{font-size:30px}.card h3{margin:10px 0 6px;font-size:19px}
-.card p{color:var(--mute);font-size:15px;margin:0 0 14px;flex:1}
-.meta{font-size:13px;color:var(--mute);margin-bottom:12px}
-.price{font-size:24px;font-weight:800}.price s{font-size:15px;color:var(--mute);font-weight:400;margin-left:6px}
-.card .btn{margin-top:12px;text-align:center;padding:11px}
-.best{border:2px solid var(--accent);position:relative}
-.best::before{content:"Best-seller";position:absolute;top:-12px;right:16px;background:var(--accent2);color:#fff;font-size:12px;font-weight:700;padding:3px 12px;border-radius:99px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
-@media(max-width:760px){.two{grid-template-columns:1fr}nav a{display:none}}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:600}
-details ul{margin:10px 0 0;padding-left:20px;color:var(--mute);font-size:15px}
-.pack{background:var(--soft);border-radius:22px;padding:34px;text-align:center}
-.pack .price{font-size:40px;margin:8px 0}
-.pack ul{list-style:none;padding:0;margin:16px auto 22px;max-width:380px;text-align:left}
-.pack li::before{content:"✓ ";color:var(--accent);font-weight:800}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px;text-align:center}
-dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);padding:26px;width:min(420px,92vw)}
-dialog::backdrop{background:rgba(0,0,0,.5)}
-dialog input{width:100%;padding:12px;margin:6px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
-.ok{color:var(--accent);font-weight:600}
-.inc{color:var(--accent);font-weight:600;font-size:15px;margin-top:6px}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>IA Académie – Formations en intelligence artificielle</title>
+
+  <!-- Vérification Google Search Console -->
+  <meta name="google-site-verification" content="4O5o-V7Pl05E7r7_n-FW0MBdL8gNZAaIqP3xqXg7Kew">
+
+  <!-- Référencement SEO -->
+  <meta name="description" content="Découvrez IA Académie : des formations en ligne sur ChatGPT, l'intelligence artificielle, le marketing digital et l'automatisation. Apprenez à utiliser l'IA pas à pas.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://iaacademiee.github.io/iaacademie/">
+  <meta name="theme-color" content="#fbfaf7">
+
+  <!-- Réseaux sociaux -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="IA Académie">
+  <meta property="og:url" content="https://iaacademiee.github.io/iaacademie/">
+  <meta property="og:title" content="IA Académie – Formations en intelligence artificielle">
+  <meta property="og:description" content="Apprenez à utiliser l’IA avec des cours simples, des exemples et des exercices. Un seul abonnement.">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Données structurées pour Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "IA Académie",
+    "url": "https://iaacademiee.github.io/iaacademie/",
+    "description": "Formations en ligne sur l’intelligence artificielle : ChatGPT et IA, marketing digital, automatisation. Un seul abonnement pour toutes les formations.",
+    "inLanguage": "fr"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg:#fbfaf7;
+      --card:#fff;
+      --ink:#16181d;
+      --mute:#5d6470;
+      --line:#e6e2d9;
+      --accent:#5b3df5;
+      --accent2:#ff7a45;
+      --soft:#efeafe;
+      color-scheme:light;
+      box-sizing:border-box;
+      padding-top:env(safe-area-inset-top,0px);
+      padding-bottom:env(safe-area-inset-bottom,0px)
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root:not([data-theme="light"]) {
+        --bg:#0f1115;
+        --card:#181b22;
+        --ink:#f1f2f5;
+        --mute:#9aa1ae;
+        --line:#2a2e38;
+        --accent:#8c78ff;
+        --accent2:#ff8f5e;
+        --soft:#211d3d;
+        color-scheme:dark
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg:#0f1115;
+      --card:#181b22;
+      --ink:#f1f2f5;
+      --mute:#9aa1ae;
+      --line:#2a2e38;
+      --accent:#8c78ff;
+      --accent2:#ff8f5e;
+      --soft:#211d3d;
+      color-scheme:dark
+    }
+
+    * {box-sizing:border-box}
+    html {scroll-behavior:smooth}
+
+    body {
+      margin:0;
+      background:var(--bg);
+      color:var(--ink);
+      font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif
+    }
+
+    .w {max-width:1080px;margin:0 auto;padding:0 20px}
+    nav {display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+    .logo {font-weight:800;font-size:20px}
+    .logo b {color:var(--accent)}
+    nav a {color:var(--mute);text-decoration:none;margin-left:20px;font-size:15px}
+
+    .btn {
+      display:inline-block;
+      background:var(--accent);
+      color:#fff;
+      border:0;
+      padding:13px 24px;
+      border-radius:12px;
+      font:600 16px inherit;
+      font-family:inherit;
+      cursor:pointer;
+      text-decoration:none
+    }
+
+    .btn.o {background:transparent;color:var(--ink);border:1px solid var(--line)}
+    .hero {padding:56px 0 40px;text-align:center}
+    .tag {display:inline-block;background:var(--soft);color:var(--accent);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:600}
+    h1 {font-size:clamp(32px,6vw,56px);line-height:1.1;margin:18px 0;letter-spacing:-1px}
+    h1 em {font-style:normal;color:var(--accent)}
+    .hero p {max-width:620px;margin:0 auto 26px;color:var(--mute);font-size:18px}
+    .stats {display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin-top:34px;color:var(--mute);font-size:14px}
+    .stats b {display:block;font-size:26px;color:var(--ink)}
+    section {padding:48px 0}
+    h2 {font-size:clamp(26px,4vw,36px);margin:0 0 8px;letter-spacing:-.5px}
+    .sub {color:var(--mute);margin:0 0 28px}
+    .grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card {background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+    .card .ic {font-size:30px}
+    .card h3 {margin:10px 0 6px;font-size:19px}
+    .card p {color:var(--mute);font-size:15px;margin:0 0 14px;flex:1}
+    .meta {font-size:13px;color:var(--mute);margin-bottom:12px}
+    .price {font-size:24px;font-weight:800}
+    .price s {font-size:15px;color:var(--mute);font-weight:400;margin-left:6px}
+    .card .btn {margin-top:12px;text-align:center;padding:11px}
+    .best {border:2px solid var(--accent);position:relative}
+    .best::before {content:"Best-seller";position:absolute;top:-12px;right:16px;background:var(--accent2);color:#fff;font-size:12px;font-weight:700;padding:3px 12px;border-radius:99px}
+    .two {display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+
+    @media(max-width:760px) {
+      .two {grid-template-columns:1fr}
+      nav a {display:none}
+    }
+
+    details {background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+    summary {cursor:pointer;font-weight:600}
+    details ul {margin:10px 0 0;padding-left:20px;color:var(--mute);font-size:15px}
+    .pack {background:var(--soft);border-radius:22px;padding:34px;text-align:center}
+    .pack .price {font-size:40px;margin:8px 0}
+    .pack ul {list-style:none;padding:0;margin:16px auto 22px;max-width:380px;text-align:left}
+    .pack li::before {content:"✓ ";color:var(--accent);font-weight:800}
+    footer {border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px;text-align:center}
+    dialog {border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);padding:26px;width:min(420px,92vw)}
+    dialog::backdrop {background:rgba(0,0,0,.5)}
+    dialog input {width:100%;padding:12px;margin:6px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+    .ok {color:var(--accent);font-weight:600}
+    .inc {color:var(--accent);font-weight:600;font-size:15px;margin-top:6px}
+  </style>
 </head>
+
 <body>
-<div class="w">
-<nav><div class="logo">IA<b>Académie</b></div><div><a href="#formations">Formations</a><a href="#programme">Programme</a><a href="#pack">Offre</a><a href="#faq">FAQ</a></div></nav>
+  <div class="w">
 
-<header class="hero">
-<span class="tag">🔥 Le sujet n°1 du moment : l’intelligence artificielle</span>
-<h1>Maîtrisez l’IA et <em>gagnez des heures</em> chaque semaine</h1>
-<p>Un seul abonnement pour accéder à toutes nos formations,  pour utiliser ChatGPT et les outils d’IA dans votre travail, votre business et votre quotidien.</p>
-<a class="btn" href="#formations">Voir les formations</a> <a class="btn o" href="#pack">S’abonner</a>
-<div class="stats"><div><b>39</b>leçons avec exercices</div><div><b>4</b>formations</div><div><b>1</b>seul abonnement</div><div><b>100 %</b>en ligne</div></div>
-</header>
+    <nav>
+      <div class="logo">IA<b>Académie</b></div>
+      <div>
+        <a href="#formations">Formations</a>
+        <a href="#programme">Programme</a>
+        <a href="#pack">Offre</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </nav>
 
-<section id="formations">
-<h2>Nos formations</h2><p class="sub">Toutes sont incluses dans l’abonnement.</p>
-<div class="grid">
-<div class="card"><div class="ic">🤖</div><h3>ChatGPT & IA : le guide complet</h3><p>De zéro à expert : rédiger de meilleures consignes, automatiser vos tâches et gagner du temps au quotidien.</p><div class="meta">15 leçons · Débutant</div><div class="inc">✓ Inclus dans l’abonnement</div></div>
-<div class="card"><div class="ic">📈</div><h3>Marketing digital avec l’IA</h3><p>Créez des contenus, des publicités et une stratégie réseaux sociaux en un temps record.</p><div class="meta">8 leçons · Intermédiaire</div><div class="inc">✓ Inclus dans l’abonnement</div></div>
-<div class="card"><div class="ic">💼</div><h3>Gagner de l’argent avec l’IA</h3><p>Lancez une activité de freelance ou de services grâce à l’IA : offres, prospection, premiers clients.</p><div class="meta">8 leçons · Tous niveaux</div><div class="inc">✓ Inclus dans l’abonnement</div></div>
-<div class="card"><div class="ic">⚙️</div><h3>Automatisation sans code</h3><p>Connectez vos outils et automatisez factures, emails et tableaux, sans écrire une ligne de code.</p><div class="meta">8 leçons · Intermédiaire</div><div class="inc">✓ Inclus dans l’abonnement</div></div>
-</div>
-</section>
+    <header class="hero">
+      <span class="tag">🔥 Le sujet n°1 du moment : l’intelligence artificielle</span>
 
-<section id="programme" class="two">
-<div><h2>Au programme de la formation phare</h2><p class="sub">« ChatGPT & IA : le guide complet » : 6 modules progressifs, avec exercices pratiques et modèles prêts à l’emploi.</p><a class="btn" href="#pack">Je me lance</a></div>
-<div>
-<details open><summary>Module 1 – Comprendre l’IA</summary><ul><li>Comment fonctionne un assistant IA</li><li>Les outils à connaître</li><li>Créer votre compte et premiers essais</li></ul></details>
-<details><summary>Module 2 – L’art des consignes (prompts)</summary><ul><li>La méthode en 5 éléments</li><li>Donner un rôle, un contexte, un format</li><li>Consignes prêtes à copier</li></ul></details>
-<details><summary>Module 3 – IA au travail</summary><ul><li>Emails, comptes rendus, présentations</li><li>Analyser des documents et des chiffres</li><li>Traduire et reformuler</li></ul></details>
-<details><summary>Module 4 – Créer du contenu</summary><ul><li>Textes, images et idées de vidéos</li><li>Calendrier de publications en 1 heure</li></ul></details>
-<details><summary>Module 5 – Automatiser</summary><ul><li>Enchaîner plusieurs tâches</li><li>Votre plan d’action</li></ul></details>
-<details><summary>Module 6 – Bonnes pratiques</summary><ul><li>Vérifier les réponses et éviter les erreurs</li><li>Protéger vos données</li></ul></details>
-</div>
-</section>
+      <h1>Maîtrisez l’IA et <em>gagnez des heures</em> chaque semaine</h1>
 
-<section id="pack">
-<div class="pack"><span class="tag">Abonnement</span><h2 style="margin-top:12px">Un seul abonnement, toutes les formations</h2>
-<p class="sub" style="margin-bottom:0">Le tarif est indiqué sur la page de paiement sécurisée PayPal.</p>
-<ul><li>Accès aux 4 formations</li><li>39 leçons avec exercices pratiques</li><li>Consignes prêtes à l’emploi</li><li>Paiement sécurisé par PayPal</li><li>Accès immédiat après le paiement</li></ul>
-<a class="btn" href="https://www.paypal.com/ncp/payment/VAJMB3GQ2SDL6" target="_blank" rel="noopener">S’abonner</a>
-<p style="font-size:13px;color:var(--mute);margin:14px 0 0">L’accès est strictement personnel : merci de ne pas le partager.</p></div>
-</section>
+      <p>Un seul abonnement pour accéder à toutes nos formations, pour utiliser ChatGPT et les outils d’IA dans votre travail, votre business et votre quotidien.</p>
 
-<section id="faq">
-<h2>Questions fréquentes</h2><p class="sub">&nbsp;</p>
-<details><summary>Faut-il des connaissances techniques ?</summary><ul><li>Non. Tout est expliqué pas à pas, dès le début.</li></ul></details>
-<details><summary>Combien de temps ai-je accès aux cours ?</summary><ul><li>Tant que votre abonnement est actif.</li></ul></details>
-<details><summary>Puis-je arrêter mon abonnement ?</summary><ul><li>Oui, vous pouvez l’annuler depuis votre compte PayPal.</li></ul></details>
-<details><summary>Puis-je suivre les cours sur mon téléphone ?</summary><ul><li>Oui, sur téléphone, tablette et ordinateur.</li></ul></details>
-</section>
-</div>
-<footer>© 2026 IA Académie · Tous droits réservés</footer>
+      <a class="btn" href="#formations">Voir les formations</a>
+      <a class="btn o" href="#pack">S’abonner</a>
 
+      <div class="stats">
+        <div><b>39</b>leçons avec exercices</div>
+        <div><b>4</b>formations</div>
+        <div><b>1</b>seul abonnement</div>
+        <div><b>100 %</b>en ligne</div>
+      </div>
+    </header>
+
+    <section id="formations">
+      <h2>Nos formations</h2>
+      <p class="sub">Toutes sont incluses dans l’abonnement.</p>
+
+      <div class="grid">
+        <div class="card">
+          <div class="ic">🤖</div>
+          <h3>ChatGPT & IA : le guide complet</h3>
+          <p>De zéro à expert : rédiger de meilleures consignes, automatiser vos tâches et gagner du temps au quotidien.</p>
+          <div class="meta">15 leçons · Débutant</div>
+          <div class="inc">✓ Inclus dans l’abonnement</div>
+        </div>
+
+        <div class="card">
+          <div class="ic">📈</div>
+          <h3>Marketing digital avec l’IA</h3>
+          <p>Créez des contenus, des publicités et une stratégie réseaux sociaux en un temps record.</p>
+          <div class="meta">8 leçons · Intermédiaire</div>
+          <div class="inc">✓ Inclus dans l’abonnement</div>
+        </div>
+
+        <div class="card">
+          <div class="ic">💼</div>
+          <h3>Gagner de l’argent avec l’IA</h3>
+          <p>Lancez une activité de freelance ou de services grâce à l’IA : offres, prospection, premiers clients.</p>
+          <div class="meta">8 leçons · Tous niveaux</div>
+          <div class="inc">✓ Inclus dans l’abonnement</div>
+        </div>
+
+        <div class="card">
+          <div class="ic">⚙️</div>
+          <h3>Automatisation sans code</h3>
+          <p>Connectez vos outils et automatisez factures, emails et tableaux, sans écrire une ligne de code.</p>
+          <div class="meta">8 leçons · Intermédiaire</div>
+          <div class="inc">✓ Inclus dans l’abonnement</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programme" class="two">
+      <div>
+        <h2>Au programme de la formation phare</h2>
+        <p class="sub">« ChatGPT & IA : le guide complet » : 6 modules progressifs, avec exercices pratiques et modèles prêts à l’emploi.</p>
+        <a class="btn" href="#pack">Je me lance</a>
+      </div>
+
+      <div>
+        <details open>
+          <summary>Module 1 – Comprendre l’IA</summary>
+          <ul>
+            <li>Comment fonctionne un assistant IA</li>
+            <li>Les outils à connaître</li>
+            <li>Créer votre compte et premiers essais</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Module 2 – L’art des consignes (prompts)</summary>
+          <ul>
+            <li>La méthode en 5 éléments</li>
+            <li>Donner un rôle, un contexte, un format</li>
+            <li>Consignes prêtes à copier</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Module 3 – IA au travail</summary>
+          <ul>
+            <li>Emails, comptes rendus, présentations</li>
+            <li>Analyser des documents et des chiffres</li>
+            <li>Traduire et reformuler</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Module 4 – Créer du contenu</summary>
+          <ul>
+            <li>Textes, images et idées de vidéos</li>
+            <li>Calendrier de publications en 1 heure</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Module 5 – Automatiser</summary>
+          <ul>
+            <li>Enchaîner plusieurs tâches</li>
+            <li>Votre plan d’action</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Module 6 – Bonnes pratiques</summary>
+          <ul>
+            <li>Vérifier les réponses et éviter les erreurs</li>
+            <li>Protéger vos données</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="pack">
+      <div class="pack">
+        <span class="tag">Abonnement</span>
+        <h2 style="margin-top:12px">Un seul abonnement, toutes les formations</h2>
+        <p class="sub" style="margin-bottom:0">Le tarif est indiqué sur la page de paiement sécurisée PayPal.</p>
+
+        <ul>
+          <li>Accès aux 4 formations</li>
+          <li>39 leçons avec exercices pratiques</li>
+          <li>Consignes prêtes à l’emploi</li>
+          <li>Paiement sécurisé par PayPal</li>
+          <li>Accès immédiat après le paiement</li>
+        </ul>
+
+        <a class="btn" href="https://www.paypal.com/ncp/payment/VAJMB3GQ2SDL6" target="_blank" rel="noopener">S’abonner</a>
+
+        <p style="font-size:13px;color:var(--mute);margin:14px 0 0">L’accès est strictement personnel : merci de ne pas le partager.</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Questions fréquentes</h2>
+      <p class="sub">&nbsp;</p>
+
+      <details>
+        <summary>Faut-il des connaissances techniques ?</summary>
+        <ul><li>Non. Tout est expliqué pas à pas, dès le début.</li></ul>
+      </details>
+
+      <details>
+        <summary>Combien de temps ai-je accès aux cours ?</summary>
+        <ul><li>Tant que votre abonnement est actif.</li></ul>
+      </details>
+
+      <details>
+        <summary>Puis-je arrêter mon abonnement ?</summary>
+        <ul><li>Oui, vous pouvez l’annuler depuis votre compte PayPal.</li></ul>
+      </details>
+
+      <details>
+        <summary>Puis-je suivre les cours sur mon téléphone ?</summary>
+        <ul><li>Oui, sur téléphone, tablette et ordinateur.</li></ul>
+      </details>
+    </section>
+
+  </div>
+
+  <footer>© 2026 IA Académie · Tous droits réservés</footer>
 </body>
 </html>
