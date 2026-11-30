@@ -1,0 +1,14 @@
+PUBLIER LE SITE SUR GITHUB PAGES
+================================
+1. Sur github.com, créez un dépôt PUBLIC nommé VOTRENOM.github.io
+   (VOTRENOM = votre nom d’utilisateur GitHub), avec un README.
+2. Dans le dépôt : Add file > Upload files. Glissez-y index.html et robots.txt,
+   puis cliquez sur « Commit changes ».
+3. Settings > Pages > Build and deployment :
+   Source = Deploy from a branch ; Branch = main ; dossier = / (root) ; Save.
+4. Attendez jusqu’à 10 minutes, puis ouvrez https://VOTRENOM.github.io
+
+Ces fichiers ne contiennent aucune adresse : ils fonctionnent avec n’importe quel nom d’utilisateur.
+La première place dans Google ou Bing n’est pas garantie : un site neuf peut mettre des semaines.
+Pour le faire connaître, inscrivez-le dans Google Search Console et Bing Webmaster Tools.
+Ne mettez dans ce dépôt public rien qui doive rester réservé aux abonnés.
