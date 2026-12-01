@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://iaacademiee.github.io/iaacademie/sitemap.xml
